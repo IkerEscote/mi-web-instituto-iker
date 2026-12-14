@@ -1,0 +1,17 @@
+PROYECTO WEB - IES DUQUE DE RIVAS
+
+1. Abre cada archivo .html y cambia TU NOMBRE por tu nombre.
+2. Mete cuatro fotos del instituto dentro de la carpeta img.
+3. Nombra las fotos exactamente:
+   foto1.jpg
+   foto2.jpg
+   foto3.jpg
+   foto4.jpg
+   Si las fotos son PNG, cambia también las extensiones en los archivos HTML.
+4. Abre index.html con doble clic para probar la web.
+5. Sube todos los archivos y la carpeta img a tu repositorio de GitHub.
+6. Activa GitHub Pages desde Settings > Pages > Deploy from a branch > main > /(root).
+
+IMPORTANTE:
+Las cuatro fotografías no están incluidas porque deben ser fotos reales del instituto que tú elijas.
+No subas solo los archivos HTML: sube también style.css y la carpeta img.
